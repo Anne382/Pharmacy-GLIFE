@@ -8,6 +8,8 @@ import Signin from './Components/Signin';
 import Adddrugs from './Components/Adddrugs';
 import Getdrugs from './Components/Getdrugs';
 import MpesaPayment from './Components/MpesaPayment';
+import Footer from './Components/Footer';
+
 
 
 function App() {
@@ -35,6 +37,8 @@ function App() {
             <Route path ='/adddrugs' element={<Adddrugs/>}/>
             <Route path ='/' element={<Getdrugs/>}/>
             <Route path ='/makepayment' element={<MpesaPayment/>}/>
+            <Route path ='/Footer' element={<Footer/>}/>
+
          
 
 
